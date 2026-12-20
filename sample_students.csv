@@ -1,0 +1,13 @@
+StudentId,FullName,Program,YearLevel,MidtermGrade,FinalExamGrade,AttendanceRate,FinalAverage,Remarks,DateRecorded
+2026001,Juan Dela Cruz,BSIT,2,88.00,91.00,95.0,89.80,Passed,2026-12-20
+2026002,Maria Clara Santos,BSCS,3,92.50,95.00,98.0,94.00,Passed,2026-12-20
+2026003,Pedro Penduko Reyes,BSIT,1,68.00,71.00,72.5,69.80,Failed,2026-12-20
+2026004,Ana Patricia Garcia,BSIS,4,84.00,86.50,90.0,85.50,Passed,2026-12-20
+2026005,Carlo Miguel Mendoza,BSCS,2,70.00,74.00,76.0,72.40,Failed,2026-12-20
+2026006,Sofia Isabel Lim,BSIS,1,79.00,82.00,86.0,80.80,Passed,2026-12-20
+2026007,Rafael Antonio Tan,BSIT,3,94.00,96.00,97.5,95.20,Passed,2026-12-20
+2026008,Bianca Louise Cruz,BSIS,2,64.00,68.00,68.0,66.40,Failed,2026-12-20
+2026009,Gabriel Jose Aquino,BSCS,4,86.00,89.00,92.0,87.80,Passed,2026-12-20
+2026010,Camille Joy Villanueva,BSIT,2,76.00,78.50,83.0,77.50,Passed,2026-12-20
+2026011,Bautista Daniel Mark,BSCS,1,81.00,84.00,88.5,82.80,Passed,2026-12-20
+2026012,Patricia Mae Ramos,BSIS,3,90.00,92.00,94.5,91.20,Passed,2026-12-20
