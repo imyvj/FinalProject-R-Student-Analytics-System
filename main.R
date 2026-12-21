@@ -4,7 +4,7 @@
 # Project: Student Performance & Academic Analytics System
 # ==============================================================================
 
-APP_BANNER_TITLE <- "STUDENT PERFORMANCE & ANALYTICS SYSTEM"
+APP_BANNER_TITLE <- "STUDENT PERFORMANCE & ACADEMIC ANALYTICS SYSTEM v1.0"
 
 # Align working directory automatically when run inside RStudio
 if (requireNamespace("rstudioapi", quietly = TRUE) && rstudioapi::isAvailable()) {
